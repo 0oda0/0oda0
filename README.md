@@ -80,7 +80,13 @@
 | **[time-doctor](https://github.com/0oda0/timedoctor)** | Read-only диагностика времени, NTP и синхронизации под Astra Linux. **Python · CLI · Debian package** | [Код и инструкция](https://github.com/0oda0/timedoctor) |
 | **[BDUI Академия](https://github.com/0oda0/bdui-academy)** | Интерактивный backend-учебник: 32 урока, практика, самопроверка и проект на Python/Go с PostgreSQL и MongoDB. Подготовлен с помощью Codex. | [Читать онлайн](https://0oda0.github.io/bdui-academy/) · [Код](https://github.com/0oda0/bdui-academy) |
 
-**[Все публичные репозитории: продукты, инструменты, эксперименты и учебные работы](PROJECTS.md)**
+**[Каталог по направлениям: продукты, инструменты и прикладные демо](PROJECTS.md)**
+
+## Направления проектов
+
+**[Desktop и Windows](PROJECTS.md#desktop)** · **[Веб и CRM](PROJECTS.md#web)** · **[Продуктивность и AI](PROJECTS.md#productivity)** · **[Игры](PROJECTS.md#gaming)** · **[Linux и CLI](PROJECTS.md#linux)** · **[Учебные материалы и демо](PROJECTS.md#education)**
+
+В публичной витрине — продукты, инструменты и содержательные примеры. Лабораторные и старые учебные заготовки хранятся отдельно.
 
 ## С чем работаю
 
