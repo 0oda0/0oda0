@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="http://155.212.173.37:8081/"><img alt="Открыть портфолио" src="assets/portfolio-link.svg" height="40"></a>
+  <a href="https://xn--80apgg5d.space/"><img alt="Открыть портфолио" src="assets/portfolio-link.svg" height="40"></a>
   <a href="https://github.com/0oda0/portfolio"><img alt="Исходники портфолио" src="assets/portfolio-code.svg" height="40"></a>
   <a href="PROJECTS.md"><img alt="Все проекты" src="assets/catalog-link.svg" height="40"></a>
 </p>
